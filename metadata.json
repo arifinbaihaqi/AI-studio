@@ -1,0 +1,6 @@
+{
+  "name": "Pintar Huruf",
+  "description": "Aplikasi edukatif dan interaktif untuk anak TK belajar mengenal huruf A-Z melalui permainan, gambar, dan suara yang menarik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
